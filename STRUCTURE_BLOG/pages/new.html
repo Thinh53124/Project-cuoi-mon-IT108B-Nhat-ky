@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>New Article</title>
+    <link rel="stylesheet" href="../style/new.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <form class="form">
+            <div class="form-header">
+                <h1 style="font-size: 24px; line-height: 100%; font-weight: 700;">📝 Add New Article</h1>
+                <a href="./all-my-post.html"><img src="../img/x-circle.png" class="close-btn"></a>
+            </div>
+
+            <br><br><br>
+
+            <!-- Title -->
+            <label for="title-input">Title:</label><br><br>
+            <input type="text" class="title-input" placeholder="Enter your title..." id="title-input"><br><br>
+            <span class="error error-title"></span><br>
+            <label for="category-input">Article Categories:</label><br><br>
+            <select id="category-input">
+
+            </select><br><br>
+
+            <label for="mood-input">Mood:</label><br><br>
+
+            <select id="mood-input">
+                <option id="mood-option">😃Happy</option>
+                <option id="mood-option">😢 Sad</option>
+                <option id="mood-option">😠 Angry</option>
+                <option id="mood-option">😴 Tired</option>
+                <option id="mood-option">😎 Confident</option>
+            </select><br><br>
+
+            <label for="textarea-input">Content:</label><br>
+            <textarea rows="8" id="textarea-input"></textarea>
+            <div class="form-status">
+                <span>Status</span>
+                <label><input type="radio" id="status-input" name="status" value="public"> &nbsp;Public</label> &nbsp;
+                <label><input type="radio" id="status-input" name="status" value="private"> &nbsp;Private</label>
+            </div>
+            <p class="error error-status"></p>
+            <br>
+            
+            <div class="input-file">
+                <input type="file" id="file-input" accept="image/*">
+                <img src="../img/content.png" alt=""><br>
+                <label for="file-input">Browse and chose the files you want to upload from your computer</label>
+            </div>
+
+
+            <button onclick="addArticle(event)">Add</button>
+
+        </form>
+        <script src="../js/new.js"></script>
+    </div>
+
+
+</body>
+
+</html>

@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- FONT + ICON -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+
+    <link rel="stylesheet" href="../style/admin-entries.css" />
+    <title>Admin entries</title>
+  </head>
+
+  <body>
+    <!-- TOPBAR -->
+    <header>
+      <div class="topbar"> 
+        <div></div>
+        <div class="icons">
+          <div class="icon-wrapper">
+            <img src="../img/mail.png" />
+            <span class="badge">2</span>
+          </div>
+          <img src="../img/bell.png" />
+          <img src="../img/head-avatar.png" class="avatar" />
+        </div>
+      </div>
+    </header>
+
+    <hr />
+
+    <div class="app">
+      <!-- SIDEBAR -->
+      <div class="sidebar">
+        <a href="custom.html" class="menu active">
+          <span class="icon-box">
+            <img class="icon" src="../img/Users_Group.png" />
+          </span>
+          Manage Users
+        </a>
+
+        <button class="menu">
+          <span class="icon-box">
+            <img class="icon" src="../img/Book@2x.png" />
+          </span>
+          Manage Entries
+        </button>
+
+        <a href="manage-post.html" class="menu">
+          <span class="icon-box">
+            <img class="icon" src="../img/Book_Open.png" />
+          </span>
+          Manage Article
+        </a>
+
+        <a href="" class="menu logout">
+          <span class="icon-box">
+            <img class="icon" src="../img/Log_Out.png" />
+          </span>
+          Log out
+        </a>
+      </div>
+
+      <!-- CONTENT -->
+      <section class="content">
+        <!-- SEARCH -->
+        <div class="search-box">
+          <i class="fa-solid fa-magnifying-glass"></i>
+          <input type="text" id="searchInput" placeholder="Search Category" />
+        </div>
+
+        <!-- BOX -->
+        <div class="manage-box">
+          <h2 class="box-title">📂 Manage Categories</h2>
+
+          <div class="form-group">
+            <label>Category Name:</label>
+            <input
+              type="text"
+              id="categoryInput"
+              placeholder="Enter category name"
+            />
+            <p class="error error-name"></p>
+            <button class="btn-add" id="btnAdd">Add Category</button>
+          </div>
+
+          <h3 class="list-title">📋 Category List</h3>
+
+          <table class="category-table">
+            <thead>
+              <tr>
+                <th>#</th>
+                <th>Category Name</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+            <tbody id="categoryBody"></tbody>
+          </table>
+        </div>
+      </section>
+    </div>
+
+    <!-- EDIT POPUP -->
+    <div class="modal" id="editModal">
+      <div class="modal-content">
+        <h3>Edit Category</h3>
+        <input type="text" id="editInput" />
+        <div class="modal-actions">
+          <button id="btnSaveEdit">Save</button>
+          <button onclick="closeModal()">Cancel</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- DELETE POPUP -->
+    <div class="modal" id="deleteModal">
+      <div class="modal-content">
+        <h3>Are you sure to delete?</h3>
+        <div class="modal-actions">
+          <button id="confirmDelete">Yes</button>
+          <button onclick="closeModal()">Cancel</button>
+        </div>
+      </div>
+    </div>
+
+    <script src="../js/admin-entries.js"></script>
+  </body>
+</html>

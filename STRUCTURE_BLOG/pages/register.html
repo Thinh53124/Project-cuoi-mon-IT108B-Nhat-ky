@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100;300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../style/register.css">
+</head>
+<body>
+    <div class="register-left">
+        <!-- <h1>Welcome to the website</h1>
+        <p>RIKKEI EDUCATION</p> -->
+    </div>
+    <div class="register-right">
+        <form action="" class="form-group">
+            <div class="register-name">
+                <div>
+                    <input type="text" id="input-first-name">
+                    <span>First name</span>
+                    <p class="error error-first-name"></p>
+                </div>
+                
+                <div>
+                    <input type="text" id="input-last-name">
+                    <span>Last Name</span>
+                    <p class="error error-last-name"></p>
+                </div>
+            </div>
+            <br>    
+            <input type="email" id="input-email">
+            <span>Email address</span>
+            <p class="error error-email"></p><br>
+            
+            <input type="password" id="input-password">
+            <span>Password</span>
+            <p class="error error-password"> The password must have at least 6 characters</p><br>
+
+            <input type="password" id="input-confirm-password">
+            <span>Confirm Password</span>
+            <p class="error error-confirm"></p><br>
+
+            <button class="btn-sumbit" onclick="register(event)">Sign up</button><br>
+             <p class="login-link">Already have account? &nbsp; <a href="login.html">login</a></p>
+        </form>
+       
+    </div>
+    <script src="../js/register.js"></script>
+</body>
+</html>
